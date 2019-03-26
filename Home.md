@@ -5,11 +5,11 @@
 # Class
 ## Http
 ![http](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/http-class.puml)
-
-![Sequence](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/sequence.puml)
-
-![Sequence](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/sequence.puml)
-
-![Sequence](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/sequence.puml)
-
-![Sequence](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/sequence.puml)
+## Api
+![Api](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/api-class.puml)
+## Controller
+![Controller](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/controller-class.puml)
+## Model
+![Model](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/model-class.puml)
+## View
+![View](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/view-class.puml)
