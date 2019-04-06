@@ -10,7 +10,7 @@
 ## Controller
 ![Controller](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/controller-class.puml)
 ## Model
-![Model](http://www.plantuml.com/plantuml/proxy?idx=1&src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/model-class.puml)
+![Model](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/model-class.puml)
 ### DB wrapper
 ![DB wrapper](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/bonewell/moneybox/develop/uml/db-wrapper-class.puml)
 ## View
